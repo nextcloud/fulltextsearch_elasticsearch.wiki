@@ -1,4 +1,4 @@
-# Complete Installation of FullNextSearch_ElasticSearch 
+# Complete Installation of FullTextSearch_ElasticSearch 
 
 
 ## Installation of the App on Nextcloud
@@ -81,7 +81,7 @@ Add and **EDIT** those lines into _readonlyrest.yml_ (usually in /etc/elasticsea
 
 This is where you define the login and password for your nextcloud, and the index to reach. In the lines above, we have 2 clouds (cloud1 and cloud2), each one having its own credentials to access its own index (my_index and another_index)
 
-_Note: yaml can be really sensitive to copypasta, [if you have issue, please use this link](https://raw.githubusercontent.com/nextcloud/fullnextsearch_elasticsearch/master/docs/readonlyrest.yml)_
+_Note: yaml can be really sensitive to copypasta, [if you have issue, please use this link](https://raw.githubusercontent.com/nextcloud/fulltextsearch_elasticsearch/master/docs/readonlyrest.yml)_
 
 
 
