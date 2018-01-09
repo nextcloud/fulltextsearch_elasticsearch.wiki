@@ -3,7 +3,7 @@
 
 ## Installation of the App on Nextcloud
 
-- If installing from the appstore, nothing else is needed. The app will be installed with a single click.
+- If installing from the appstore, nothing else is needed to be done in this section. Skip to the next section and install the servlet.
 
 - If installing the app manually (ie. source downloaded from github), you will need to install some dependencies by running the command below in the root folder of the app:
 
