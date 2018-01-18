@@ -45,7 +45,7 @@ There is 2 ways to implement Basic Authentication to your ElasticSearch:
 
 ### Security with ReadonlyREST
 
-[Installation of ReadonlyREST](https://readonlyrest.com/documentation/index.html#Overview--Installing)
+[Installation of ReadonlyREST](https://github.com/beshu-tech/readonlyrest-docs/blob/master/elasticsearch.md)
 
 _Note: If you cannot find ReadonlyREST available for your current version of elasticsearch, you can downgrade using:_
 >     apt-get install elasticsearch=6.1.0
