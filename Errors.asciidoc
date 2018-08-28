@@ -28,3 +28,12 @@ _Check that you configured the right index._
 ```
 _You will need the ingest-attachment plugin._
 
+
+
+
+***
+```
+│ Exception: Elasticsearch\Common\Exceptions\Forbidden403Exception
+│ Message: blocked by: [FORBIDDEN/12/index read-only / allow delete (api)];
+```
+_You may need to check and free disk usage then *reset* fulltextsearch._
