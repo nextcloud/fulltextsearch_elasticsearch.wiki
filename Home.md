@@ -93,7 +93,7 @@ If you want to index non-plaintext content (PDF, by example) you will need:
 
 Usually, the elasticsearch-plugin executable is in _/usr/share/elasticsearch/bin/_
 
-
+_Note: in newer versions of Elasticsearch, the ingest-attachment functionallity is already part of the distribution and does not need to be installed separately. See https://www.elastic.co/guide/en/elasticsearch/reference/8.8/processors.html for details_
 
 
 ## Restarting the service
