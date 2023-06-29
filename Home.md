@@ -15,16 +15,21 @@
 The document is about an installation on Debian using https://www.elastic.co/guide/en/elasticsearch/reference/6.1/deb.html  
 _(Please keep me updated of [your installation on other OS](https://www.elastic.co/guide/en/elasticsearch/reference/master/_installation.html))_
 
->     wget -qO - https://artifacts.elastic.co/GPG-KEY-elasticsearch | sudo apt-key add -
+>     wget -qO - https://artifacts.elastic.co/GPG-KEY-elasticsearch | sudo gpg --dearmor -o /usr/share/keyrings/elasticsearch-keyring.gpg
 
 >     sudo apt-get install apt-transport-https
 
->     echo "deb https://artifacts.elastic.co/packages/6.x/apt stable main" | sudo tee -a /etc/apt/sources.list.d/elastic-6.x.list
+>     echo "deb [signed-by=/usr/share/keyrings/elasticsearch-keyring.gpg] https://artifacts.elastic.co/packages/8.x/apt stable main" | sudo tee /etc/apt/sources.list.d/elastic-8.x.list
 
->     sudo apt-get update && sudo apt-get install elasticsearch
+>     sudo apt-get update && sudo apt-get install elasticsearch=8.6.1
 
+_Note: starting from app version 26, we use the Elasticsearch client version 8.6.1. We recommend to use the same Elasticsearch server version for best compatibility. You can find the currently used ES client version in the [app dependencies](https://github.com/nextcloud/fulltextsearch_elasticsearch/blob/master/composer.json#L29)._
 
+See https://www.elastic.co/guide/en/elasticsearch/reference/8.6/deb.html for more details on how to install Elasticsearch on Debian.
 
+## Installation of Elasticsearch via Docker
+
+An alternative installation method is to install Elastic via [Docker](https://www.docker.com/). You can find the official installation instructions [here](https://www.elastic.co/guide/en/elasticsearch/reference/8.6/docker.html). A ready to use template can be found here: https://github.com/R0Wi/elasticsearch-nextcloud-docker
 
 ## Security:
 
